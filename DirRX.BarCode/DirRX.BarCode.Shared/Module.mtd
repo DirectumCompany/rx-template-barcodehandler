@@ -32,9 +32,11 @@
   "IsolatedAssemblyName": "DirRX.BarCode.Isolated",
   "IsolatedNamespace": "DirRX.BarCode.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "DirRX",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "DirRX.BarCode",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "DirRX.BarCode.Server",
   "ServerNamespace": "DirRX.BarCode.Server",
   "SharedAssemblyName": "DirRX.BarCode.Shared",
@@ -45,7 +47,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",
